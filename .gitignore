@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# next. local settings and restricted source data
+.env.*
+!/.env.example
+/data/
+01-홍철톤-채팅용-전체-맥락.md
+02-홍철톤-가상데이터-부록.md
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
